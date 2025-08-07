@@ -1,0 +1,21 @@
+[project]
+name = "cme"
+version = "0.1.0"
+description = "A utility tool to convert CSV, excel, and parquet files amongst each other from the command line"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastexcel>=0.14.0",
+    "pandas>=2.3.1",
+    "polars>=1.32.0",
+    "xlsxwriter>=3.2.5",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+]
+
+[project.scripts]
+cme = 'main:main'
+
